@@ -1,6 +1,6 @@
 {
   "name": "@ottili/foundation-capabilities",
-  "version": "3.0.0-alpha.1",
+  "version": "3.0.0-alpha.2",
   "description": "Ottili Foundation capability surfaces — the typed edge between a product UI and a platform mechanism, with one problem-to-state table (workstreams H, I and J)",
   "license": "Apache-2.0",
   "type": "module",
@@ -90,18 +90,18 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@ottili/contracts-core": "3.0.0-alpha.1",
-    "@ottili/foundation-contracts": "3.0.0-alpha.1",
-    "@ottili/foundation-core": "3.0.0-alpha.1",
-    "@ottili/foundation-client": "3.0.0-alpha.1",
-    "@ottili/foundation-react": "3.0.0-alpha.1",
-    "@ottili/foundation-ui": "3.0.0-alpha.1"
+    "@ottili/contracts-core": "3.0.0-alpha.2",
+    "@ottili/foundation-contracts": "3.0.0-alpha.2",
+    "@ottili/foundation-core": "3.0.0-alpha.2",
+    "@ottili/foundation-client": "3.0.0-alpha.2",
+    "@ottili/foundation-react": "3.0.0-alpha.2",
+    "@ottili/foundation-ui": "3.0.0-alpha.2"
   },
   "peerDependencies": {
     "react": "^18.3.0 || ^19.0.0"
   },
   "devDependencies": {
-    "@ottili/foundation-design": "3.0.0-alpha.1",
+    "@ottili/foundation-design": "3.0.0-alpha.2",
     "typescript": "5.7.2",
     "react": "^19.3.0",
     "@types/react": "19.3.4"
