@@ -1,0 +1,46 @@
+{
+  "budgetFactor": 1.15,
+  "bundle": {
+    "src/capabilities/can.ts": {
+      "subpath": "./capabilities/can",
+      "minifiedBytes": 5007,
+      "budgetBytes": 5800
+    },
+    "src/capabilities/contracts.ts": {
+      "subpath": "./capabilities",
+      "minifiedBytes": 7141,
+      "budgetBytes": 8300
+    },
+    "src/capabilities/lifecycle.ts": {
+      "subpath": "./capabilities/lifecycle",
+      "minifiedBytes": 476,
+      "budgetBytes": 600
+    },
+    "src/capabilities/meters.ts": {
+      "subpath": "./capabilities/meters",
+      "minifiedBytes": 1131,
+      "budgetBytes": 1400
+    },
+    "src/capabilities/states.ts": {
+      "subpath": "./capabilities/states",
+      "minifiedBytes": 1325,
+      "budgetBytes": 1600
+    },
+    "src/capabilities/view.ts": {
+      "subpath": "./capabilities/view",
+      "minifiedBytes": 14780,
+      "budgetBytes": 17000
+    }
+  },
+  "render": {
+    "rows": 10000,
+    "measuredMs": 556.5,
+    "budgetMs": 700
+  },
+  "memory": {
+    "cycles": 200,
+    "measuredHeapGrowthBytes": -12434,
+    "budgetHeapGrowthBytes": 524288
+  },
+  "measuredAt": "2026-10-21T04:45:38.985Z"
+}
